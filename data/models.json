@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "generated_at": "2026-11-30T12:58:00+0000",
-    "total": 309,
+    "generated_at": "2026-12-07T12:42:28+0000",
+    "total": 322,
     "source": "huggingface",
     "filter": "downloads>=500, >=1 EU language, OSS license",
-    "new_this_run": 10,
+    "new_this_run": 13,
     "broken_links": 0
   },
   "models": [
@@ -14,7 +14,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 13923459,
+      "downloads": 13733951,
       "size_mb": null,
       "languages": [
         "en"
@@ -24,7 +24,7 @@
       ],
       "model_url": "https://huggingface.co/hexgrad/Kokoro-82M",
       "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -34,7 +34,7 @@
       "source": "huggingface",
       "license": "mit",
       "license_oss": true,
-      "downloads": 3065112,
+      "downloads": 3548881,
       "size_mb": null,
       "languages": [
         "da",
@@ -68,7 +68,7 @@
       ],
       "model_url": "https://huggingface.co/ResembleAI/chatterbox",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -78,7 +78,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2392088,
+      "downloads": 2434298,
       "size_mb": null,
       "languages": [
         "en"
@@ -88,7 +88,7 @@
       ],
       "model_url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -98,7 +98,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1752427,
+      "downloads": 1886986,
       "size_mb": null,
       "languages": [
         "de",
@@ -118,7 +118,7 @@
       ],
       "model_url": "https://huggingface.co/Serveurperso/Qwen3-TTS-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -149,7 +149,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1020428,
+      "downloads": 1109982,
       "size_mb": null,
       "languages": [
         "da",
@@ -183,7 +183,7 @@
       ],
       "model_url": "https://huggingface.co/openbmb/VoxCPM2",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -193,7 +193,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1014167,
+      "downloads": 1016978,
       "size_mb": null,
       "languages": [
         "en"
@@ -203,7 +203,7 @@
       ],
       "model_url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX",
       "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -213,7 +213,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 924919,
+      "downloads": 930183,
       "size_mb": null,
       "languages": [
         "de",
@@ -233,37 +233,7 @@
       ],
       "model_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
-      "name": "Qwen3",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 585445,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -273,7 +243,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 410319,
+      "downloads": 766664,
       "size_mb": null,
       "languages": [
         "de",
@@ -293,10 +263,40 @@
       ],
       "model_url": "https://huggingface.co/Serveurperso/OmniVoice-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
+    },
+    {
+      "id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "name": "Qwen3",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 424347,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "gradium/phonon-31m-en",
@@ -304,7 +304,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 385951,
+      "downloads": 418982,
       "size_mb": null,
       "languages": [
         "en"
@@ -314,7 +314,7 @@
       ],
       "model_url": "https://huggingface.co/gradium/phonon-31m-en",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
@@ -325,7 +325,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 252314,
+      "downloads": 326868,
       "size_mb": null,
       "languages": [
         "bg",
@@ -369,7 +369,7 @@
       ],
       "model_url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-16"
@@ -380,7 +380,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 238879,
+      "downloads": 252488,
       "size_mb": null,
       "languages": [
         "en"
@@ -390,30 +390,10 @@
       ],
       "model_url": "https://huggingface.co/mlx-community/orpheus-3b-0.1-ft-bf16",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
-    },
-    {
-      "id": "speechbrain/tts-hifigan-libritts-22050Hz",
-      "name": "tts",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 201893,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-libritts-22050Hz",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
     },
     {
       "id": "ai4bharat/indic-parler-tts",
@@ -421,7 +401,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 199487,
+      "downloads": 200743,
       "size_mb": null,
       "languages": [
         "en"
@@ -431,58 +411,29 @@
       ],
       "model_url": "https://huggingface.co/ai4bharat/indic-parler-tts",
       "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
     {
-      "id": "microsoft/VibeVoice-1.5B",
-      "name": "VibeVoice",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 176884,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/microsoft/VibeVoice-1.5B",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
-      "name": "Fun",
+      "id": "speechbrain/tts-hifigan-libritts-22050Hz",
+      "name": "tts",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 135361,
+      "downloads": 153729,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
+        "en"
       ],
-      "model_url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-libritts-22050Hz",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
+      "samples_generated": false
     },
     {
       "id": "kyutai/tts-1.6b-en_fr",
@@ -507,12 +458,62 @@
       "samples_generated": false
     },
     {
+      "id": "christopherthompson81/MOSS-TTSD-GGUF",
+      "name": "MOSS",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 115173,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/christopherthompson81/MOSS-TTSD-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
+      "id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "name": "Fun",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 114978,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "model_url": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
+    },
+    {
       "id": "OpenMOSS-Team/MOSS-TTS-Nano-100M",
       "name": "MOSS",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 120872,
+      "downloads": 106659,
       "size_mb": null,
       "languages": [
         "cs",
@@ -544,36 +545,9 @@
       ],
       "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
-    },
-    {
-      "id": "audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
-      "name": "Ming",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 101667,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr"
-      ],
-      "model_url": "https://huggingface.co/audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-26"
     },
     {
       "id": "software-mansion/Kokoro-82M-ExecuTorch",
@@ -661,6 +635,53 @@
       "samples_generated": false
     },
     {
+      "id": "microsoft/VibeVoice-1.5B",
+      "name": "VibeVoice",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 96659,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/microsoft/VibeVoice-1.5B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
+      "name": "Ming",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 93058,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/audio-cpp/Ming-3.0-TTS-0.5B-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
       "id": "mohammedaly22/VoiceTut-TTS-GGUF",
       "name": "VoiceTut",
       "source": "huggingface",
@@ -682,12 +703,102 @@
       "new_at": "2026-10-12"
     },
     {
+      "id": "gradium/phonon-40m-de",
+      "name": "phonon",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 82608,
+      "size_mb": null,
+      "languages": [
+        "de"
+      ],
+      "eu_languages": [
+        "de"
+      ],
+      "model_url": "https://huggingface.co/gradium/phonon-40m-de",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
+      "id": "litert-community/Kokoro-82M",
+      "name": "Kokoro",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 81771,
+      "size_mb": null,
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/litert-community/Kokoro-82M",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
+      "id": "microsoft/VibeVoice-Realtime-0.5B",
+      "name": "VibeVoice",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 80771,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "onnx-community/Kokoro-82M-ONNX",
+      "name": "Kokoro",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 80540,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/onnx-community/Kokoro-82M-ONNX",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
       "id": "samuel-vitorino/sopro-v2-turbo",
       "name": "sopro",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 87565,
+      "downloads": 79526,
       "size_mb": null,
       "languages": [
         "de",
@@ -703,18 +814,18 @@
       ],
       "model_url": "https://huggingface.co/samuel-vitorino/sopro-v2-turbo",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-07"
     },
     {
-      "id": "onnx-community/Kokoro-82M-ONNX",
-      "name": "Kokoro",
+      "id": "davidxifeng/zipvoice-gguf",
+      "name": "zipvoice",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 80598,
+      "downloads": 76723,
       "size_mb": null,
       "languages": [
         "en"
@@ -722,70 +833,58 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/onnx-community/Kokoro-82M-ONNX",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "microsoft/VibeVoice-Realtime-0.5B",
-      "name": "VibeVoice",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 77409,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B",
+      "model_url": "https://huggingface.co/davidxifeng/zipvoice-gguf",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "gradium/phonon-40m-de",
-      "name": "phonon",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 75248,
-      "size_mb": null,
-      "languages": [
-        "de"
-      ],
-      "eu_languages": [
-        "de"
-      ],
-      "model_url": "https://huggingface.co/gradium/phonon-40m-de",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-10-26"
+      "new_at": "2026-09-21"
     },
     {
-      "id": "mlx-community/Kokoro-82M-bf16",
-      "name": "Kokoro",
+      "id": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+      "name": "MOSS",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 71146,
+      "downloads": 72049,
       "size_mb": null,
       "languages": [
-        "en"
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hu",
+        "it",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sv"
       ],
       "eu_languages": [
-        "en"
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hu",
+        "it",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sv"
       ],
-      "model_url": "https://huggingface.co/mlx-community/Kokoro-82M-bf16",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -833,60 +932,12 @@
       "new_at": "2026-08-24"
     },
     {
-      "id": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
-      "name": "MOSS",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 70559,
-      "size_mb": null,
-      "languages": [
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "hu",
-        "it",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "sv"
-      ],
-      "eu_languages": [
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "hu",
-        "it",
-        "nl",
-        "pl",
-        "pt",
-        "ro",
-        "sv"
-      ],
-      "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
       "id": "OpenMOSS-Team/MOSS-TTS-v1.5",
       "name": "MOSS",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 66794,
+      "downloads": 67342,
       "size_mb": null,
       "languages": [
         "cs",
@@ -924,38 +975,29 @@
       ],
       "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
     {
-      "id": "litert-community/Kokoro-82M",
+      "id": "mlx-community/Kokoro-82M-bf16",
       "name": "Kokoro",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 63463,
+      "downloads": 64126,
       "size_mb": null,
       "languages": [
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
       "eu_languages": [
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
-      "model_url": "https://huggingface.co/litert-community/Kokoro-82M",
+      "model_url": "https://huggingface.co/mlx-community/Kokoro-82M-bf16",
       "framework": "kokoro",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-26"
+      "samples_generated": false
     },
     {
       "id": "vibevoice/VibeVoice-1.5B-hf",
@@ -1000,6 +1042,37 @@
       "new_at": "2026-11-09"
     },
     {
+      "id": "sakasegawa/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
+      "name": "Qwen3",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 55612,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/sakasegawa/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
+    },
+    {
       "id": "mlx-community/chatterbox-turbo-4bit",
       "name": "chatterbox",
       "source": "huggingface",
@@ -1021,33 +1094,12 @@
       "new_at": "2026-10-12"
     },
     {
-      "id": "davidxifeng/zipvoice-gguf",
-      "name": "zipvoice",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 42811,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/davidxifeng/zipvoice-gguf",
-      "framework": "unknown",
-      "last_checked": "2026-10-19T08:31:01+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-09-21"
-    },
-    {
       "id": "unsloth/orpheus-3b-0.1-ft",
       "name": "orpheus",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 42538,
+      "downloads": 43696,
       "size_mb": null,
       "languages": [
         "en"
@@ -1057,81 +1109,10 @@
       ],
       "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-ft",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
-    },
-    {
-      "id": "canopylabs/orpheus-3b-0.1-ft",
-      "name": "orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 40095,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "gradium/phonon-40m-fr",
-      "name": "phonon",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 37022,
-      "size_mb": null,
-      "languages": [
-        "fr"
-      ],
-      "eu_languages": [
-        "fr"
-      ],
-      "model_url": "https://huggingface.co/gradium/phonon-40m-fr",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-26"
-    },
-    {
-      "id": "gradium/phonon-40m-multilingual",
-      "name": "phonon",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 34475,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/gradium/phonon-40m-multilingual",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-26"
     },
     {
       "id": "audio-cpp/Ming-3.0-Audio-Tiny-GGUF",
@@ -1150,6 +1131,35 @@
       "model_url": "https://huggingface.co/audio-cpp/Ming-3.0-Audio-Tiny-GGUF",
       "framework": "unknown",
       "last_checked": "2026-11-02T10:33:37+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
+      "id": "gradium/phonon-40m-multilingual",
+      "name": "phonon",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 33745,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/gradium/phonon-40m-multilingual",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
@@ -1214,7 +1224,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 32160,
+      "downloads": 31232,
       "size_mb": null,
       "languages": [
         "en"
@@ -1224,70 +1234,30 @@
       ],
       "model_url": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
       "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
     {
-      "id": "Edge0/Audio8-TTS-Realistic-Air",
-      "name": "Audio8",
+      "id": "n4ze3m/tiny-voca",
+      "name": "tiny",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 29564,
+      "downloads": 31157,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "sv"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "sv"
+        "en"
       ],
-      "model_url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
+      "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
-      "id": "parler-tts/parler-tts-mini-v1",
-      "name": "parler",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 29280,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-v1",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
+      "new_at": "2026-11-23"
     },
     {
       "id": "vibevoice/VibeVoice-1.5B",
@@ -1309,6 +1279,47 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-10"
+    },
+    {
+      "id": "gradium/phonon-40m-es",
+      "name": "phonon",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 28213,
+      "size_mb": null,
+      "languages": [
+        "es"
+      ],
+      "eu_languages": [
+        "es"
+      ],
+      "model_url": "https://huggingface.co/gradium/phonon-40m-es",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
+      "id": "parler-tts/parler-tts-mini-v1",
+      "name": "parler",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 27954,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-v1",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "nineninesix/gepard-1.0",
@@ -1338,25 +1349,46 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "gradium/phonon-40m-es",
+      "id": "gradium/phonon-40m-fr",
       "name": "phonon",
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 26280,
+      "downloads": 26989,
       "size_mb": null,
       "languages": [
-        "es"
+        "fr"
       ],
       "eu_languages": [
-        "es"
+        "fr"
       ],
-      "model_url": "https://huggingface.co/gradium/phonon-40m-es",
+      "model_url": "https://huggingface.co/gradium/phonon-40m-fr",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "canopylabs/orpheus-3b-0.1-ft",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 25453,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "cstr/qwen3-tts-0.6b-customvoice-GGUF",
@@ -1390,119 +1422,45 @@
       "new_at": "2026-10-26"
     },
     {
-      "id": "nari-labs/Dia-1.6B-0626",
-      "name": "Dia",
+      "id": "Edge0/Audio8-TTS-Realistic-Air",
+      "name": "Audio8",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 22935,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/nari-labs/Dia-1.6B-0626",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-02"
-    },
-    {
-      "id": "n4ze3m/tiny-voca",
-      "name": "tiny",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 21711,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-23"
-    },
-    {
-      "id": "kenpath/svara-tts-v1",
-      "name": "svara",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 21521,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/kenpath/svara-tts-v1",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "vibevoice/VibeVoice-7B",
-      "name": "VibeVoice",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 20112,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/vibevoice/VibeVoice-7B",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "suno/bark-small",
-      "name": "bark",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 18823,
+      "downloads": 25298,
       "size_mb": null,
       "languages": [
         "de",
         "en",
         "es",
+        "fi",
         "fr",
         "it",
+        "nl",
+        "no",
         "pl",
-        "pt"
+        "pt",
+        "sv"
       ],
       "eu_languages": [
         "de",
         "en",
         "es",
+        "fi",
         "fr",
         "it",
+        "nl",
+        "no",
         "pl",
-        "pt"
+        "pt",
+        "sv"
       ],
-      "model_url": "https://huggingface.co/suno/bark-small",
-      "framework": "bark",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
-      "samples_generated": false
+      "samples_generated": false,
+      "new_at": "2026-11-09"
     },
     {
       "id": "KittenML/kitten-tts-2-mini",
@@ -1510,7 +1468,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 18414,
+      "downloads": 24614,
       "size_mb": null,
       "languages": [
         "da",
@@ -1538,10 +1496,103 @@
       ],
       "model_url": "https://huggingface.co/KittenML/kitten-tts-2-mini",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-16"
+    },
+    {
+      "id": "nari-labs/Dia-1.6B-0626",
+      "name": "Dia",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 22935,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/nari-labs/Dia-1.6B-0626",
+      "framework": "unknown",
+      "last_checked": "2026-11-30T12:57:54+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-02"
+    },
+    {
+      "id": "suno/bark-small",
+      "name": "bark",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 22077,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pl",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pl",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/suno/bark-small",
+      "framework": "bark",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "kenpath/svara-tts-v1",
+      "name": "svara",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 21521,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/kenpath/svara-tts-v1",
+      "framework": "unknown",
+      "last_checked": "2026-11-23T11:49:39+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "FluidInference/kokoro-82m-coreml",
+      "name": "kokoro",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 21382,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/FluidInference/kokoro-82m-coreml",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "sahilmahendrakar/Paradee-8M-v1.2",
@@ -1565,43 +1616,12 @@
       "new_at": "2026-11-02"
     },
     {
-      "id": "sakasegawa/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
-      "name": "Qwen3",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 17485,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/sakasegawa/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-09T10:55:42+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
       "id": "inclusionAI/Ming-3.0-tts-0.5B",
       "name": "Ming",
       "source": "huggingface",
       "license": "mit",
       "license_oss": true,
-      "downloads": 17440,
+      "downloads": 17501,
       "size_mb": null,
       "languages": [
         "de",
@@ -1617,10 +1637,43 @@
       ],
       "model_url": "https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "software-mansion/Reverb-TTS",
+      "name": "Reverb",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 17445,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pl",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pl",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/software-mansion/Reverb-TTS",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-23"
     },
     {
       "id": "travis-moore/sema-tts-afro",
@@ -1644,33 +1697,46 @@
       "new_at": "2026-11-23"
     },
     {
-      "id": "FunAudioLLM/CosyVoice2-0.5B",
-      "name": "CosyVoice2",
+      "id": "isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF",
+      "name": "orpheus",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 15759,
+      "downloads": 15899,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
+        "en"
       ],
-      "model_url": "https://huggingface.co/FunAudioLLM/CosyVoice2-0.5B",
+      "model_url": "https://huggingface.co/isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-17"
+      "new_at": "2026-08-04"
+    },
+    {
+      "id": "vibevoice/VibeVoice-7B",
+      "name": "VibeVoice",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 15452,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/vibevoice/VibeVoice-7B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "gradium/phonon-40m-en",
@@ -1678,7 +1744,7 @@
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 15743,
+      "downloads": 14745,
       "size_mb": null,
       "languages": [
         "en"
@@ -1688,10 +1754,75 @@
       ],
       "model_url": "https://huggingface.co/gradium/phonon-40m-en",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "parler-tts/parler-tts-mini-multilingual-v1.1",
+      "name": "parler",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 14604,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pl",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pl",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-multilingual-v1.1",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "KittenML/kitten-tts-2-nano",
+      "name": "kitten",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 14159,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/KittenML/kitten-tts-2-nano",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-16"
     },
     {
       "id": "unsloth/orpheus-3b-0.1-ft-GGUF",
@@ -1777,38 +1908,33 @@
       "new_at": "2026-08-24"
     },
     {
-      "id": "parler-tts/parler-tts-mini-multilingual-v1.1",
-      "name": "parler",
+      "id": "FunAudioLLM/CosyVoice2-0.5B",
+      "name": "CosyVoice2",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 13437,
+      "downloads": 13436,
       "size_mb": null,
       "languages": [
         "de",
         "en",
         "es",
         "fr",
-        "it",
-        "nl",
-        "pl",
-        "pt"
+        "it"
       ],
       "eu_languages": [
         "de",
         "en",
         "es",
         "fr",
-        "it",
-        "nl",
-        "pl",
-        "pt"
+        "it"
       ],
-      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-multilingual-v1.1",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/FunAudioLLM/CosyVoice2-0.5B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
-      "samples_generated": false
+      "samples_generated": false,
+      "new_at": "2026-08-17"
     },
     {
       "id": "gradium/phonon-40m-pt",
@@ -1830,27 +1956,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
-    },
-    {
-      "id": "NeuML/ljspeech-jets-onnx",
-      "name": "ljspeech",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 12764,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/NeuML/ljspeech-jets-onnx",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
     },
     {
       "id": "Audio8/Audio8-TTS-Preview-0.6b",
@@ -1886,12 +1991,12 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF",
-      "name": "orpheus",
+      "id": "NeuML/ljspeech-jets-onnx",
+      "name": "ljspeech",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 12631,
+      "downloads": 12418,
       "size_mb": null,
       "languages": [
         "en"
@@ -1899,9 +2004,9 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/isaiahbjork/orpheus-3b-0.1-ft-Q4_K_M-GGUF",
+      "model_url": "https://huggingface.co/NeuML/ljspeech-jets-onnx",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
@@ -1912,7 +2017,7 @@
       "source": "huggingface",
       "license": "mit",
       "license_oss": true,
-      "downloads": 12575,
+      "downloads": 12404,
       "size_mb": null,
       "languages": [
         "de",
@@ -1934,7 +2039,7 @@
       ],
       "model_url": "https://huggingface.co/suno/bark",
       "framework": "bark",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -1960,12 +2065,55 @@
       "new_at": "2026-08-04"
     },
     {
+      "id": "OpenMOSS-Team/MOSS-TTSD-v1.0",
+      "name": "MOSS",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 11162,
+      "size_mb": null,
+      "languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "hu",
+        "it",
+        "pl",
+        "pt",
+        "sv"
+      ],
+      "eu_languages": [
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "hu",
+        "it",
+        "pl",
+        "pt",
+        "sv"
+      ],
+      "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-05"
+    },
+    {
       "id": "OpenMOSS-Team/MOSS-TTS-Realtime",
       "name": "MOSS",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 11938,
+      "downloads": 10856,
       "size_mb": null,
       "languages": [
         "cs",
@@ -1997,43 +2145,31 @@
       ],
       "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
     },
     {
-      "id": "software-mansion/Reverb-TTS",
-      "name": "Reverb",
+      "id": "firstpixel/F5-TTS-pt-br",
+      "name": "F5",
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 11708,
+      "downloads": 10730,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pl",
         "pt"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pl",
         "pt"
       ],
-      "model_url": "https://huggingface.co/software-mansion/Reverb-TTS",
+      "model_url": "https://huggingface.co/firstpixel/F5-TTS-pt-br",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-11-23"
+      "new_at": "2026-08-04"
     },
     {
       "id": "cstr/voxcpm2-GGUF",
@@ -2081,80 +2217,6 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "KittenML/kitten-tts-2-nano",
-      "name": "kitten",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 10320,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/KittenML/kitten-tts-2-nano",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-16"
-    },
-    {
-      "id": "OpenMOSS-Team/MOSS-TTSD-v1.0",
-      "name": "MOSS",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 10302,
-      "size_mb": null,
-      "languages": [
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fr",
-        "hu",
-        "it",
-        "pl",
-        "pt",
-        "sv"
-      ],
-      "eu_languages": [
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fr",
-        "hu",
-        "it",
-        "pl",
-        "pt",
-        "sv"
-      ],
-      "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-05"
-    },
-    {
       "id": "JTS-AI/JaiTTS-F5TTS",
       "name": "JaiTTS",
       "source": "huggingface",
@@ -2175,6 +2237,31 @@
       "samples_generated": false,
       "new_at": "2026-08-04",
       "deprecated_reason": "HTTP 401"
+    },
+    {
+      "id": "sahilmahendrakar/Paradee-8M-v1.3",
+      "name": "Paradee",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 9776,
+      "size_mb": null,
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "eu_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-16"
     },
     {
       "id": "Soul-AILab/SoulX-Singer",
@@ -2268,77 +2355,25 @@
       "new_at": "2026-10-19"
     },
     {
-      "id": "firstpixel/F5-TTS-pt-br",
-      "name": "F5",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 8832,
-      "size_mb": null,
-      "languages": [
-        "pt"
-      ],
-      "eu_languages": [
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/firstpixel/F5-TTS-pt-br",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "inclusionAI/Ming-3.0-tts-tiny",
-      "name": "Ming",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 8806,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr"
-      ],
-      "model_url": "https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-26"
-    },
-    {
-      "id": "sahilmahendrakar/Paradee-8M-v1.3",
-      "name": "Paradee",
+      "id": "mohammedaly22/VoiceTut-TTS",
+      "name": "VoiceTut",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 8073,
+      "downloads": 8433,
       "size_mb": null,
       "languages": [
-        "en",
-        "es",
-        "fr"
+        "en"
       ],
       "eu_languages": [
-        "en",
-        "es",
-        "fr"
+        "en"
       ],
-      "model_url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/mohammedaly22/VoiceTut-TTS",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-11-16"
+      "new_at": "2026-08-04"
     },
     {
       "id": "calcuis/chatterbox-gguf",
@@ -2360,6 +2395,57 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "KittenML/kitten-tts-2-pico",
+      "name": "kitten",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 7527,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/KittenML/kitten-tts-2-pico",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-16"
+    },
+    {
+      "id": "parler-tts/parler-tts-mini-v1.1",
+      "name": "parler",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 7471,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-v1.1",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "Edge0/Audio8-TTS-Realistic-0.6b",
@@ -2443,12 +2529,12 @@
       "samples_generated": false
     },
     {
-      "id": "openbmb/VoxCPM-0.5B",
-      "name": "VoxCPM",
+      "id": "maya-research/maya2-native",
+      "name": "maya2",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 6882,
+      "downloads": 6869,
       "size_mb": null,
       "languages": [
         "en"
@@ -2456,12 +2542,33 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/openbmb/VoxCPM-0.5B",
+      "model_url": "https://huggingface.co/maya-research/maya2-native",
       "framework": "unknown",
-      "last_checked": "2026-10-26T08:32:30+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-17"
+      "new_at": "2026-11-02"
+    },
+    {
+      "id": "unsloth/orpheus-3b-0.1-ft-unsloth-bnb-4bit",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 6761,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-ft-unsloth-bnb-4bit",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "nari-labs/Dia2-2B",
@@ -2485,27 +2592,6 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "maya-research/maya2-native",
-      "name": "maya2",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 6647,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/maya-research/maya2-native",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-02"
-    },
-    {
       "id": "ResembleAI/chatterbox-turbo-ONNX",
       "name": "chatterbox",
       "source": "huggingface",
@@ -2525,26 +2611,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-17"
-    },
-    {
-      "id": "parler-tts/parler-tts-mini-v1.1",
-      "name": "parler",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 6564,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-v1.1",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
     },
     {
       "id": "maya-research/maya1",
@@ -2588,43 +2654,12 @@
       "samples_generated": false
     },
     {
-      "id": "KittenML/kitten-tts-2-pico",
-      "name": "kitten",
+      "id": "parler-tts/parler-tts-large-v1",
+      "name": "parler",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 5875,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/KittenML/kitten-tts-2-pico",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-16"
-    },
-    {
-      "id": "sesame/csm-1b",
-      "name": "csm",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 5480,
+      "downloads": 5515,
       "size_mb": null,
       "languages": [
         "en"
@@ -2632,9 +2667,9 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/sesame/csm-1b",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/parler-tts/parler-tts-large-v1",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -2682,6 +2717,37 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-10"
+    },
+    {
+      "id": "Ekam/Libra-TTS",
+      "name": "Libra",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 5450,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/Ekam/Libra-TTS",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-30"
     },
     {
       "id": "mlx-community/chatterbox-multilingual-v3",
@@ -2769,26 +2835,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-12"
-    },
-    {
-      "id": "parler-tts/parler-tts-large-v1",
-      "name": "parler",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 5277,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/parler-tts/parler-tts-large-v1",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
     },
     {
       "id": "AtomicChat/ZONOS3-Mini-GGUF",
@@ -2919,6 +2965,47 @@
       "new_at": "2026-08-04"
     },
     {
+      "id": "openbmb/VoxCPM-0.5B",
+      "name": "VoxCPM",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 4808,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/openbmb/VoxCPM-0.5B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-17"
+    },
+    {
+      "id": "sesame/csm-1b",
+      "name": "csm",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 4724,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/sesame/csm-1b",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
       "id": "Sunbird/orpheus-3b-tts-multilingual",
       "name": "orpheus",
       "source": "huggingface",
@@ -2988,48 +3075,6 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "nari-labs/Dia-1.6B",
-      "name": "Dia",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 4600,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/nari-labs/Dia-1.6B",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "mohammedaly22/VoiceTut-TTS",
-      "name": "VoiceTut",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 4401,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/mohammedaly22/VoiceTut-TTS",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
       "id": "OpenMOSS-Team/MOSS-TTS",
       "name": "MOSS",
       "source": "huggingface",
@@ -3072,6 +3117,27 @@
       "samples_generated": false
     },
     {
+      "id": "nari-labs/Dia-1.6B",
+      "name": "Dia",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 4314,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/nari-labs/Dia-1.6B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
+    },
+    {
       "id": "Solidaxel/Qwen3-TTS-GGUF",
       "name": "Qwen3",
       "source": "huggingface",
@@ -3103,6 +3169,54 @@
       "new_at": "2026-10-12"
     },
     {
+      "id": "inclusionAI/Ming-3.0-tts-tiny",
+      "name": "Ming",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 4180,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-26"
+    },
+    {
+      "id": "Harsha001/Maya2-Native-GGUF",
+      "name": "Maya2",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 4111,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/Harsha001/Maya2-Native-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
+    },
+    {
       "id": "FluidInference/pocket-tts-coreml",
       "name": "pocket",
       "source": "huggingface",
@@ -3122,6 +3236,56 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-21"
+    },
+    {
+      "id": "aoi-ot/VibeVoice-Large",
+      "name": "VibeVoice",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 4064,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/aoi-ot/VibeVoice-Large",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-31"
+    },
+    {
+      "id": "spybyscript/scyllasband",
+      "name": "scyllasband",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 3955,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "model_url": "https://huggingface.co/spybyscript/scyllasband",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
     },
     {
       "id": "BricksDisplay/Qwen3-TTS-12Hz-1.7B-CustomVoice-GGUF",
@@ -3155,12 +3319,54 @@
       "new_at": "2026-11-16"
     },
     {
+      "id": "mlx-community/orpheus-3b-0.1-ft-4bit",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 3880,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/mlx-community/orpheus-3b-0.1-ft-4bit",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-10-05"
+    },
+    {
+      "id": "KakaruHayate/GSV.CPP",
+      "name": "GSV.CPP",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 3789,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/KakaruHayate/GSV.CPP",
+      "framework": "vits",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
+    },
+    {
       "id": "prince-canuma/Kokoro-82M",
       "name": "Kokoro",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 3786,
+      "downloads": 3735,
       "size_mb": null,
       "languages": [
         "en"
@@ -3170,7 +3376,7 @@
       ],
       "model_url": "https://huggingface.co/prince-canuma/Kokoro-82M",
       "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -3239,43 +3445,43 @@
       "new_at": "2026-08-24"
     },
     {
-      "id": "mlx-community/orpheus-3b-0.1-ft-4bit",
-      "name": "orpheus",
+      "id": "alien79/f5-ita-test",
+      "name": "f5",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "cc-by-4.0",
       "license_oss": true,
-      "downloads": 3319,
+      "downloads": 3398,
       "size_mb": null,
       "languages": [
-        "en"
+        "it"
       ],
       "eu_languages": [
-        "en"
+        "it"
       ],
-      "model_url": "https://huggingface.co/mlx-community/orpheus-3b-0.1-ft-4bit",
+      "model_url": "https://huggingface.co/alien79/f5-ita-test",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-10-05"
+      "new_at": "2026-08-04"
     },
     {
-      "id": "unsloth/orpheus-3b-0.1-pretrained",
-      "name": "orpheus",
+      "id": "alien79/F5-TTS-italian",
+      "name": "F5",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "cc-by-4.0",
       "license_oss": true,
-      "downloads": 3286,
+      "downloads": 3396,
       "size_mb": null,
       "languages": [
-        "en"
+        "it"
       ],
       "eu_languages": [
-        "en"
+        "it"
       ],
-      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-pretrained",
+      "model_url": "https://huggingface.co/alien79/F5-TTS-italian",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
@@ -3378,6 +3584,27 @@
       "new_at": "2026-08-31"
     },
     {
+      "id": "unsloth/orpheus-3b-0.1-pretrained",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 3141,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-pretrained",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
+    },
+    {
       "id": "cstr/qwen3-tts-1.7b-voicedesign-GGUF",
       "name": "qwen3",
       "source": "huggingface",
@@ -3409,39 +3636,6 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "Edge0/Audio8-TTS-Preview-0.6b",
-      "name": "Audio8",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 3109,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl",
-        "pl"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl",
-        "pl"
-      ],
-      "model_url": "https://huggingface.co/Edge0/Audio8-TTS-Preview-0.6b",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-09-14"
-    },
-    {
       "id": "BricksDisplay/MOSS-TTS-Realtime-GGUF",
       "name": "MOSS",
       "source": "huggingface",
@@ -3458,27 +3652,6 @@
       "model_url": "https://huggingface.co/BricksDisplay/MOSS-TTS-Realtime-GGUF",
       "framework": "unknown",
       "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "saheedniyi/YarnGPT2",
-      "name": "YarnGPT2",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 3034,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/saheedniyi/YarnGPT2",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
@@ -3505,12 +3678,33 @@
       "new_at": "2026-08-17"
     },
     {
+      "id": "cstr/chatterbox-turbo-GGUF",
+      "name": "chatterbox",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 2934,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/cstr/chatterbox-turbo-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-23"
+    },
+    {
       "id": "marduk-ra/F5-TTS-German",
       "name": "F5",
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 2836,
+      "downloads": 2856,
       "size_mb": null,
       "languages": [
         "de"
@@ -3520,10 +3714,119 @@
       ],
       "model_url": "https://huggingface.co/marduk-ra/F5-TTS-German",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-05"
+    },
+    {
+      "id": "saheedniyi/YarnGPT2",
+      "name": "YarnGPT2",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2853,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/saheedniyi/YarnGPT2",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
+    },
+    {
+      "id": "litert-community/Qwen3-TTS-12Hz-0.6B-Base",
+      "name": "Qwen3",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2849,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/litert-community/Qwen3-TTS-12Hz-0.6B-Base",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-17"
+    },
+    {
+      "id": "kugelaudio/kugelaudio-0-open",
+      "name": "kugelaudio",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 2847,
+      "size_mb": null,
+      "languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sv"
+      ],
+      "eu_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sv"
+      ],
+      "model_url": "https://huggingface.co/kugelaudio/kugelaudio-0-open",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "ilintar/moss-voicegen-gguf",
@@ -3545,27 +3848,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-23"
-    },
-    {
-      "id": "ByteDance/MegaTTS3",
-      "name": "MegaTTS3",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 2811,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/ByteDance/MegaTTS3",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-31"
     },
     {
       "id": "prithivMLmods/VoxCPM2-GGUF",
@@ -3660,177 +3942,89 @@
       "samples_generated": false
     },
     {
-      "id": "mistralai/Voxtral-4B-TTS-2603",
-      "name": "Voxtral",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 2578,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "kugelaudio/kugelaudio-0-open",
-      "name": "kugelaudio",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 2492,
-      "size_mb": null,
-      "languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "hr",
-        "hu",
-        "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sv"
-      ],
-      "eu_languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "fi",
-        "fr",
-        "hr",
-        "hu",
-        "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sv"
-      ],
-      "model_url": "https://huggingface.co/kugelaudio/kugelaudio-0-open",
-      "framework": "unknown",
-      "last_checked": "2026-11-02T10:33:37+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "KakaruHayate/GSV.CPP",
-      "name": "GSV.CPP",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 2459,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/KakaruHayate/GSV.CPP",
-      "framework": "vits",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
-      "id": "cstr/chatterbox-turbo-GGUF",
-      "name": "chatterbox",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 2437,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/cstr/chatterbox-turbo-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-23"
-    },
-    {
-      "id": "FluidInference/kokoro-82m-coreml",
-      "name": "kokoro",
+      "id": "Edge0/Audio8-TTS-Preview-0.6b",
+      "name": "Audio8",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2430,
+      "downloads": 2631,
       "size_mb": null,
       "languages": [
-        "en"
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pl"
       ],
       "eu_languages": [
-        "en"
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pl"
       ],
-      "model_url": "https://huggingface.co/FluidInference/kokoro-82m-coreml",
-      "framework": "kokoro",
-      "last_checked": "2026-09-28T09:23:14+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "litert-community/Matcha-TTS",
-      "name": "Matcha",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 2420,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/litert-community/Matcha-TTS",
+      "model_url": "https://huggingface.co/Edge0/Audio8-TTS-Preview-0.6b",
       "framework": "unknown",
-      "last_checked": "2026-10-26T08:32:30+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-17"
+      "new_at": "2026-09-14"
+    },
+    {
+      "id": "Arm/qwen3-tts-0-6b-base-mix-precision",
+      "name": "qwen3",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2619,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/Arm/qwen3-tts-0-6b-base-mix-precision",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
+      "id": "ByteDance/MegaTTS3",
+      "name": "MegaTTS3",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2408,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/ByteDance/MegaTTS3",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-31"
     },
     {
       "id": "mlx-community/VoxCPM2-bf16",
@@ -3873,6 +4067,26 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-31"
+    },
+    {
+      "id": "cstr/kokoro-82m-GGUF",
+      "name": "kokoro",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2383,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/cstr/kokoro-82m-GGUF",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "Serveurperso/pocket-tts-GGUF",
@@ -3963,12 +4177,12 @@
       "new_at": "2026-11-23"
     },
     {
-      "id": "cstr/dots-tts-soar-GGUF",
-      "name": "dots",
+      "id": "lex-au/Orpheus-3b-FT-Q8_0.gguf",
+      "name": "Orpheus",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2223,
+      "downloads": 2334,
       "size_mb": null,
       "languages": [
         "en"
@@ -3976,9 +4190,51 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/cstr/dots-tts-soar-GGUF",
+      "model_url": "https://huggingface.co/lex-au/Orpheus-3b-FT-Q8_0.gguf",
       "framework": "unknown",
-      "last_checked": "2026-10-26T08:32:30+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
+    },
+    {
+      "id": "Lucasllfs/Razo-piper-voice",
+      "name": "Razo",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 2316,
+      "size_mb": null,
+      "languages": [
+        "pt"
+      ],
+      "eu_languages": [
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/Lucasllfs/Razo-piper-voice",
+      "framework": "piper",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
+    },
+    {
+      "id": "litert-community/Matcha-TTS",
+      "name": "Matcha",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 2308,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/litert-community/Matcha-TTS",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-17"
@@ -3989,7 +4245,7 @@
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 2195,
+      "downloads": 2274,
       "size_mb": null,
       "languages": [
         "de",
@@ -4013,18 +4269,18 @@
       ],
       "model_url": "https://huggingface.co/HKUSTAudio/Llasa-1B-Multilingual",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
     },
     {
-      "id": "cstr/kokoro-82m-GGUF",
-      "name": "kokoro",
+      "id": "cstr/dots-tts-soar-GGUF",
+      "name": "dots",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2190,
+      "downloads": 2223,
       "size_mb": null,
       "languages": [
         "en"
@@ -4032,32 +4288,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/cstr/kokoro-82m-GGUF",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
-      "id": "cstr/vibevoice-1.5b-GGUF",
-      "name": "vibevoice",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 2173,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/cstr/vibevoice-1.5b-GGUF",
+      "model_url": "https://huggingface.co/cstr/dots-tts-soar-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-08-24T03:53:44+0000",
+      "last_checked": "2026-10-26T08:32:30+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-10"
+      "new_at": "2026-08-17"
     },
     {
       "id": "OpenMOSS-Team/MOSS-TTS-GGUF",
@@ -4065,7 +4301,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2153,
+      "downloads": 2192,
       "size_mb": null,
       "languages": [
         "cs",
@@ -4097,10 +4333,51 @@
       ],
       "model_url": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "cstr/vibevoice-1.5b-GGUF",
+      "name": "vibevoice",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 2173,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/cstr/vibevoice-1.5b-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-08-24T03:53:44+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-10"
+    },
+    {
+      "id": "mlx-community/Kokoro-82M-8bit",
+      "name": "Kokoro",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 2109,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/mlx-community/Kokoro-82M-8bit",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "HKUSTAudio/Llasa-1B",
@@ -4108,7 +4385,7 @@
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 2113,
+      "downloads": 2093,
       "size_mb": null,
       "languages": [
         "en"
@@ -4118,7 +4395,7 @@
       ],
       "model_url": "https://huggingface.co/HKUSTAudio/Llasa-1B",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
@@ -4166,12 +4443,12 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "lex-au/Orpheus-3b-FT-Q8_0.gguf",
-      "name": "Orpheus",
+      "id": "second-state/OuteTTS-0.2-500M-GGUF",
+      "name": "OuteTTS",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 2035,
+      "downloads": 2020,
       "size_mb": null,
       "languages": [
         "en"
@@ -4179,32 +4456,45 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/lex-au/Orpheus-3b-FT-Q8_0.gguf",
+      "model_url": "https://huggingface.co/second-state/OuteTTS-0.2-500M-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-09-14"
+    },
+    {
+      "id": "mistralai/Voxtral-4B-TTS-2603",
+      "name": "Voxtral",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 1990,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
-    },
-    {
-      "id": "mlx-community/Kokoro-82M-8bit",
-      "name": "Kokoro",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 2031,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/mlx-community/Kokoro-82M-8bit",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
     },
     {
       "id": "parler-tts/parler_tts_mini_v0.1",
@@ -4212,7 +4502,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 2009,
+      "downloads": 1977,
       "size_mb": null,
       "languages": [
         "en"
@@ -4222,7 +4512,7 @@
       ],
       "model_url": "https://huggingface.co/parler-tts/parler_tts_mini_v0.1",
       "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -4295,56 +4585,46 @@
       "new_at": "2026-11-02"
     },
     {
-      "id": "netease-youdao/Confucius4-TTS",
-      "name": "Confucius4",
+      "id": "aungzaythant/Howard-0.6B",
+      "name": "Howard",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1881,
+      "downloads": 1854,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
-      "model_url": "https://huggingface.co/netease-youdao/Confucius4-TTS",
+      "model_url": "https://huggingface.co/aungzaythant/Howard-0.6B",
       "framework": "unknown",
-      "last_checked": "2026-11-16T10:39:56+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-31"
+      "new_at": "2026-12-07"
     },
     {
-      "id": "alien79/f5-ita-test",
-      "name": "f5",
+      "id": "Mungert/maya1-GGUF",
+      "name": "maya1",
       "source": "huggingface",
-      "license": "cc-by-4.0",
+      "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1830,
+      "downloads": 1831,
       "size_mb": null,
       "languages": [
-        "it"
+        "en"
       ],
       "eu_languages": [
-        "it"
+        "en"
       ],
-      "model_url": "https://huggingface.co/alien79/f5-ita-test",
+      "model_url": "https://huggingface.co/Mungert/maya1-GGUF",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-04"
+      "new_at": "2026-12-07"
     },
     {
       "id": "mrfakename/OpenF5-TTS-Base",
@@ -4366,6 +4646,27 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-14"
+    },
+    {
+      "id": "kjanh/KhanhTTS-OmniVoice",
+      "name": "KhanhTTS",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1801,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/kjanh/KhanhTTS-OmniVoice",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "cstr/qwen3-tts-0.6b-base-GGUF",
@@ -4420,12 +4721,12 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "unsloth/orpheus-3b-0.1-ft-unsloth-bnb-4bit",
-      "name": "orpheus",
+      "id": "vishalrao8/piper-jarvis-high",
+      "name": "piper",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "mit",
       "license_oss": true,
-      "downloads": 1750,
+      "downloads": 1751,
       "size_mb": null,
       "languages": [
         "en"
@@ -4433,12 +4734,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-ft-unsloth-bnb-4bit",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/vishalrao8/piper-jarvis-high",
+      "framework": "piper",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-04"
+      "new_at": "2026-12-07"
     },
     {
       "id": "eduardem/piper-liana-romanian",
@@ -4686,75 +4987,6 @@
       "new_at": "2026-09-21"
     },
     {
-      "id": "splendor1811/omnivoice-vietnamese",
-      "name": "omnivoice",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 1561,
-      "size_mb": null,
-      "languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "ga",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sl",
-        "sv"
-      ],
-      "eu_languages": [
-        "bg",
-        "cs",
-        "da",
-        "de",
-        "el",
-        "en",
-        "es",
-        "et",
-        "fi",
-        "fr",
-        "ga",
-        "hr",
-        "hu",
-        "it",
-        "lt",
-        "lv",
-        "mt",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "ro",
-        "sk",
-        "sl",
-        "sv"
-      ],
-      "model_url": "https://huggingface.co/splendor1811/omnivoice-vietnamese",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-10"
-    },
-    {
       "id": "prithivMLmods/ZONOS3-Mini-GGUF",
       "name": "ZONOS3",
       "source": "huggingface",
@@ -4808,6 +5040,52 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-23"
+    },
+    {
+      "id": "second-state/OuteTTS-0.3-500M-GGUF",
+      "name": "OuteTTS",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 1541,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/second-state/OuteTTS-0.3-500M-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-09"
+    },
+    {
+      "id": "QuantFactory/orpheus-3b-0.1-ft-GGUF",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1512,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/QuantFactory/orpheus-3b-0.1-ft-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "BricksDisplay/Soprano-1.1-80M-GGUF",
@@ -4884,35 +5162,6 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "spybyscript/scyllasband",
-      "name": "scyllasband",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 1488,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it"
-      ],
-      "model_url": "https://huggingface.co/spybyscript/scyllasband",
-      "framework": "unknown",
-      "last_checked": "2026-11-16T10:39:56+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
       "id": "vibevoice/VibeVoice-7B-hf",
       "name": "VibeVoice",
       "source": "huggingface",
@@ -4967,27 +5216,6 @@
       "new_at": "2026-08-17"
     },
     {
-      "id": "aoi-ot/VibeVoice-Large",
-      "name": "VibeVoice",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 1432,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/aoi-ot/VibeVoice-Large",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-31"
-    },
-    {
       "id": "Oomni/mithi-v2-flash",
       "name": "mithi",
       "source": "huggingface",
@@ -5009,43 +5237,12 @@
       "new_at": "2026-11-23"
     },
     {
-      "id": "Ekam/Libra-TTS",
-      "name": "Libra",
+      "id": "silma-ai/silma-tts",
+      "name": "silma",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1403,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/Ekam/Libra-TTS",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-30"
-    },
-    {
-      "id": "ARTPARK-IISc/DhVaani-0.5",
-      "name": "DhVaani",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 1390,
+      "downloads": 1370,
       "size_mb": null,
       "languages": [
         "en"
@@ -5053,33 +5250,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/ARTPARK-IISc/DhVaani-0.5",
+      "model_url": "https://huggingface.co/silma-ai/silma-tts",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-24"
-    },
-    {
-      "id": "nvidia/tts_en_fastpitch",
-      "name": "tts_en_fastpitch",
-      "source": "huggingface",
-      "license": "cc-by-4.0",
-      "license_oss": true,
-      "downloads": 1374,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/nvidia/tts_en_fastpitch",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-02"
+      "new_at": "2026-10-19"
     },
     {
       "id": "simonfxr/kokoro.cpp-GGUF",
@@ -5110,25 +5286,114 @@
       "samples_generated": false
     },
     {
-      "id": "alien79/F5-TTS-italian",
-      "name": "F5",
+      "id": "lex-au/Orpheus-3b-FT-Q4_K_M.gguf",
+      "name": "Orpheus",
       "source": "huggingface",
-      "license": "cc-by-4.0",
+      "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1329,
+      "downloads": 1361,
       "size_mb": null,
       "languages": [
-        "it"
+        "en"
       ],
       "eu_languages": [
-        "it"
+        "en"
       ],
-      "model_url": "https://huggingface.co/alien79/F5-TTS-italian",
+      "model_url": "https://huggingface.co/lex-au/Orpheus-3b-FT-Q4_K_M.gguf",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
+    },
+    {
+      "id": "OuteAI/OuteTTS-0.2-500M-GGUF",
+      "name": "OuteTTS",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 1320,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/OuteAI/OuteTTS-0.2-500M-GGUF",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
+      "id": "splendor1811/omnivoice-vietnamese",
+      "name": "omnivoice",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1308,
+      "size_mb": null,
+      "languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ga",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "eu_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ga",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "model_url": "https://huggingface.co/splendor1811/omnivoice-vietnamese",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-10"
     },
     {
       "id": "cstr/bark-small-GGUF",
@@ -5220,6 +5485,27 @@
       "new_at": "2026-08-31"
     },
     {
+      "id": "nvidia/tts_en_fastpitch",
+      "name": "tts_en_fastpitch",
+      "source": "huggingface",
+      "license": "cc-by-4.0",
+      "license_oss": true,
+      "downloads": 1241,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/nvidia/tts_en_fastpitch",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-02"
+    },
+    {
       "id": "cstr/pocket-tts-GGUF",
       "name": "pocket",
       "source": "huggingface",
@@ -5239,27 +5525,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-04"
-    },
-    {
-      "id": "nvidia/tts_hifigan",
-      "name": "tts_hifigan",
-      "source": "huggingface",
-      "license": "cc-by-4.0",
-      "license_oss": true,
-      "downloads": 1223,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/nvidia/tts_hifigan",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-02"
     },
     {
       "id": "mradermacher/NOESIS-Qwen3-TTS-1.7B-Talker-Combo-LLM2-ASR2-BF16-GGUF",
@@ -5331,12 +5596,12 @@
       "new_at": "2026-10-12"
     },
     {
-      "id": "silma-ai/silma-tts",
-      "name": "silma",
+      "id": "neugi-com/swarai",
+      "name": "swarai",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1203,
+      "downloads": 1208,
       "size_mb": null,
       "languages": [
         "en"
@@ -5344,12 +5609,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/silma-ai/silma-tts",
+      "model_url": "https://huggingface.co/neugi-com/swarai",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-10-19"
+      "new_at": "2026-12-07"
     },
     {
       "id": "Mungert/orpheus-3b-0.1-ft-GGUF",
@@ -5417,6 +5682,27 @@
       "new_at": "2026-08-31"
     },
     {
+      "id": "prithivMLmods/tiny-voca-GGUF",
+      "name": "tiny",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1119,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/prithivMLmods/tiny-voca-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-23"
+    },
+    {
       "id": "lapislabsai/Delibes-8M-esES",
       "name": "Delibes",
       "source": "huggingface",
@@ -5459,12 +5745,12 @@
       "new_at": "2026-11-23"
     },
     {
-      "id": "eustlb/csm-1b",
-      "name": "csm",
+      "id": "nvidia/tts_hifigan",
+      "name": "tts_hifigan",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "cc-by-4.0",
       "license_oss": true,
-      "downloads": 1102,
+      "downloads": 1097,
       "size_mb": null,
       "languages": [
         "en"
@@ -5472,33 +5758,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/eustlb/csm-1b",
+      "model_url": "https://huggingface.co/nvidia/tts_hifigan",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
-      "id": "neuphonic/neutts-2e",
-      "name": "neutts",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 1082,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/neuphonic/neutts-2e",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-23"
+      "new_at": "2026-11-02"
     },
     {
       "id": "cstr/piper-voices-GGUF",
@@ -5522,6 +5787,29 @@
       "status": "active",
       "samples_generated": true,
       "sample_count": 0
+    },
+    {
+      "id": "freddyaboulton/3b-es_it-ft-research_release-Q4_K_M-GGUF",
+      "name": "3b",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1073,
+      "size_mb": null,
+      "languages": [
+        "es",
+        "it"
+      ],
+      "eu_languages": [
+        "es",
+        "it"
+      ],
+      "model_url": "https://huggingface.co/freddyaboulton/3b-es_it-ft-research_release-Q4_K_M-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
     },
     {
       "id": "Aratako/MioTTS-0.6B",
@@ -5629,27 +5917,6 @@
       "new_at": "2026-10-26"
     },
     {
-      "id": "lex-au/Orpheus-3b-FT-Q4_K_M.gguf",
-      "name": "Orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 1022,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/lex-au/Orpheus-3b-FT-Q4_K_M.gguf",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
       "id": "Phoonnx/f5tts-multi-sema_afro-unicode",
       "name": "f5tts",
       "source": "huggingface",
@@ -5671,12 +5938,12 @@
       "new_at": "2026-11-23"
     },
     {
-      "id": "11mlabs/indri-0.1-124m-tts",
-      "name": "indri",
+      "id": "YeeNyunn/nara-mini-v1",
+      "name": "nara",
       "source": "huggingface",
-      "license": "cc-by-sa-4.0",
+      "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 1013,
+      "downloads": 1009,
       "size_mb": null,
       "languages": [
         "en"
@@ -5684,12 +5951,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/11mlabs/indri-0.1-124m-tts",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-31"
+      "new_at": "2026-11-23"
     },
     {
       "id": "syvai/plapre-nano-v2",
@@ -5711,6 +5978,48 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-16"
+    },
+    {
+      "id": "speechbrain/tts-hifigan-libritts-16kHz",
+      "name": "tts",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 1001,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-libritts-16kHz",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-24"
+    },
+    {
+      "id": "unsloth/orpheus-3b-0.1-pretrained-unsloth-bnb-4bit",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 991,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-pretrained-unsloth-bnb-4bit",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-09-28"
     },
     {
       "id": "dheeyantra/dhee-indic-f5",
@@ -5788,12 +6097,33 @@
       "new_at": "2026-09-14"
     },
     {
+      "id": "ARTPARK-IISc/DhVaani-0.5",
+      "name": "DhVaani",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 961,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/ARTPARK-IISc/DhVaani-0.5",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-24"
+    },
+    {
       "id": "parler-tts/parler-tts-mini-expresso",
       "name": "parler",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 964,
+      "downloads": 958,
       "size_mb": null,
       "languages": [
         "en"
@@ -5803,31 +6133,10 @@
       ],
       "model_url": "https://huggingface.co/parler-tts/parler-tts-mini-expresso",
       "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-02"
-    },
-    {
-      "id": "kjanh/KhanhTTS-OmniVoice",
-      "name": "KhanhTTS",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 954,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/kjanh/KhanhTTS-OmniVoice",
-      "framework": "unknown",
-      "last_checked": "2026-10-05T10:02:07+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
     },
     {
       "id": "Nextcloud-AI/Kokoro-82M",
@@ -5850,35 +6159,67 @@
       "samples_generated": false
     },
     {
-      "id": "litert-community/Qwen3-TTS-12Hz-0.6B-Base",
-      "name": "Qwen3",
+      "id": "eustlb/csm-1b",
+      "name": "csm",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 910,
+      "downloads": 921,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt"
+        "en"
       ],
-      "model_url": "https://huggingface.co/litert-community/Qwen3-TTS-12Hz-0.6B-Base",
+      "model_url": "https://huggingface.co/eustlb/csm-1b",
       "framework": "unknown",
-      "last_checked": "2026-10-26T08:32:30+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-17"
+      "new_at": "2026-08-04"
+    },
+    {
+      "id": "YatharthS/VelvetVoice",
+      "name": "VelvetVoice",
+      "source": "huggingface",
+      "license": "cc-by-4.0",
+      "license_oss": true,
+      "downloads": 917,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/YatharthS/VelvetVoice",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
+      "id": "bilalfaye/speecht5_tts-wolof-v0.2",
+      "name": "speecht5_tts",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 914,
+      "size_mb": null,
+      "languages": [
+        "fr"
+      ],
+      "eu_languages": [
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/bilalfaye/speecht5_tts-wolof-v0.2",
+      "framework": "speecht5",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-09-14"
     },
     {
       "id": "herimor/voxtream2",
@@ -5923,26 +6264,6 @@
       "new_at": "2026-11-09"
     },
     {
-      "id": "OuteAI/OuteTTS-0.2-500M-GGUF",
-      "name": "OuteTTS",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 881,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/OuteAI/OuteTTS-0.2-500M-GGUF",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
-    },
-    {
       "id": "BH-Builds/goonj-1-82M",
       "name": "goonj",
       "source": "huggingface",
@@ -5964,12 +6285,12 @@
       "new_at": "2026-09-28"
     },
     {
-      "id": "second-state/OuteTTS-0.2-500M-GGUF",
-      "name": "OuteTTS",
+      "id": "neuphonic/neutts-2e",
+      "name": "neutts",
       "source": "huggingface",
-      "license": "cc-by-nc-4.0",
+      "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 865,
+      "downloads": 863,
       "size_mb": null,
       "languages": [
         "en"
@@ -5977,12 +6298,12 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/second-state/OuteTTS-0.2-500M-GGUF",
+      "model_url": "https://huggingface.co/neuphonic/neutts-2e",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-09-14"
+      "new_at": "2026-11-23"
     },
     {
       "id": "mlx-community/Kokoro-82M-4bit",
@@ -5990,7 +6311,7 @@
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 864,
+      "downloads": 860,
       "size_mb": null,
       "languages": [
         "en"
@@ -6000,7 +6321,7 @@
       ],
       "model_url": "https://huggingface.co/mlx-community/Kokoro-82M-4bit",
       "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false
     },
@@ -6025,6 +6346,27 @@
       "samples_generated": false
     },
     {
+      "id": "OuteAI/OuteTTS-0.1-350M-GGUF",
+      "name": "OuteTTS",
+      "source": "huggingface",
+      "license": "cc-by-4.0",
+      "license_oss": true,
+      "downloads": 842,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/OuteAI/OuteTTS-0.1-350M-GGUF",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-17"
+    },
+    {
       "id": "audo/orpheus-3b-0.1-ft",
       "name": "orpheus",
       "source": "huggingface",
@@ -6046,53 +6388,43 @@
       "new_at": "2026-08-10"
     },
     {
-      "id": "litert-community/Audio8-TTS-Realistic-0.6b",
-      "name": "Audio8",
+      "id": "netease-youdao/Confucius4-TTS",
+      "name": "Confucius4",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 800,
+      "downloads": 826,
       "size_mb": null,
       "languages": [
         "de",
         "en",
         "es",
-        "fi",
         "fr",
         "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "sv"
+        "pt"
       ],
       "eu_languages": [
         "de",
         "en",
         "es",
-        "fi",
         "fr",
         "it",
-        "nl",
-        "no",
-        "pl",
-        "pt",
-        "sv"
+        "pt"
       ],
-      "model_url": "https://huggingface.co/litert-community/Audio8-TTS-Realistic-0.6b",
+      "model_url": "https://huggingface.co/netease-youdao/Confucius4-TTS",
       "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-11-23"
+      "new_at": "2026-08-31"
     },
     {
-      "id": "speechbrain/tts-hifigan-ljspeech",
-      "name": "tts",
+      "id": "mlx-community/csm-1b",
+      "name": "csm",
       "source": "huggingface",
       "license": "apache-2.0",
       "license_oss": true,
-      "downloads": 798,
+      "downloads": 822,
       "size_mb": null,
       "languages": [
         "en"
@@ -6100,12 +6432,33 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-ljspeech",
+      "model_url": "https://huggingface.co/mlx-community/csm-1b",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-08-04"
+      "new_at": "2026-10-19"
+    },
+    {
+      "id": "mehdi-hf/tiny-ava",
+      "name": "tiny",
+      "source": "huggingface",
+      "license": "cc-by-4.0",
+      "license_oss": true,
+      "downloads": 815,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/mehdi-hf/tiny-ava",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-30"
     },
     {
       "id": "hans00/MOSS-TTSD-v0.7-GGUF",
@@ -6127,27 +6480,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-30"
-    },
-    {
-      "id": "mlx-community/csm-1b",
-      "name": "csm",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 789,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/mlx-community/csm-1b",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-10-19"
     },
     {
       "id": "OuteAI/OuteTTS-1.0-0.6B-GGUF",
@@ -6185,27 +6517,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-10"
-    },
-    {
-      "id": "YeeNyunn/nara-mini-v1",
-      "name": "nara",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 782,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/YeeNyunn/nara-mini-v1",
-      "framework": "kokoro",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-23"
     },
     {
       "id": "ylacombe/bark-small",
@@ -6280,27 +6591,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-02"
-    },
-    {
-      "id": "bilalfaye/speecht5_tts-wolof-v0.2",
-      "name": "speecht5_tts",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 770,
-      "size_mb": null,
-      "languages": [
-        "fr"
-      ],
-      "eu_languages": [
-        "fr"
-      ],
-      "model_url": "https://huggingface.co/bilalfaye/speecht5_tts-wolof-v0.2",
-      "framework": "speecht5",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-09-14"
     },
     {
       "id": "canopylabs/3b-fr-ft-research_release",
@@ -6397,27 +6687,6 @@
       "new_at": "2026-09-28"
     },
     {
-      "id": "QuantFactory/orpheus-3b-0.1-ft-GGUF",
-      "name": "orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 747,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/QuantFactory/orpheus-3b-0.1-ft-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-10-12T10:17:46+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
-    },
-    {
       "id": "OuteAI/OuteTTS-1.0-0.6B",
       "name": "OuteTTS",
       "source": "huggingface",
@@ -6453,27 +6722,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-07"
-    },
-    {
-      "id": "Harsha001/Maya2-Native-GGUF",
-      "name": "Maya2",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 743,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/Harsha001/Maya2-Native-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-09T10:55:42+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
     },
     {
       "id": "Edge0/Audio8-TTS-Preview-0.6B-ONNX-INT4",
@@ -6580,27 +6828,6 @@
       "new_at": "2026-09-28"
     },
     {
-      "id": "speechbrain/tts-hifigan-libritts-16kHz",
-      "name": "tts",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 727,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-libritts-16kHz",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-24"
-    },
-    {
       "id": "cstr/parler-tts-mini-v1.1-GGUF",
       "name": "parler",
       "source": "huggingface",
@@ -6619,6 +6846,27 @@
       "last_checked": "2026-08-04T22:39:42+0000",
       "status": "active",
       "samples_generated": false
+    },
+    {
+      "id": "speechbrain/tts-hifigan-ljspeech",
+      "name": "tts",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 720,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/speechbrain/tts-hifigan-ljspeech",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-04"
     },
     {
       "id": "lex-au/Orpheus-3b-German-FT-Q8_0.gguf",
@@ -6707,6 +6955,52 @@
       "new_at": "2026-10-19"
     },
     {
+      "id": "mlx-community/orpheus-3b-0.1-ft-8bit",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 712,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/mlx-community/orpheus-3b-0.1-ft-8bit",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-30"
+    },
+    {
+      "id": "second-state/OuteTTS-0.3-1B-GGUF",
+      "name": "OuteTTS",
+      "source": "huggingface",
+      "license": "cc-by-nc-4.0",
+      "license_oss": true,
+      "downloads": 711,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "fr"
+      ],
+      "model_url": "https://huggingface.co/second-state/OuteTTS-0.3-1B-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-09-21"
+    },
+    {
       "id": "BricksDisplay/OuteTTS-1.0-0.6B-GGUF",
       "name": "OuteTTS",
       "source": "huggingface",
@@ -6742,6 +7036,27 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
+    },
+    {
+      "id": "PkmX/orpheus-3b-0.1-ft-Q8_0-GGUF",
+      "name": "orpheus",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 702,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/PkmX/orpheus-3b-0.1-ft-Q8_0-GGUF",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-30"
     },
     {
       "id": "owensong/Inflect-Micro-v2",
@@ -6810,27 +7125,6 @@
       "new_at": "2026-10-26"
     },
     {
-      "id": "OuteAI/OuteTTS-0.1-350M-GGUF",
-      "name": "OuteTTS",
-      "source": "huggingface",
-      "license": "cc-by-4.0",
-      "license_oss": true,
-      "downloads": 685,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/OuteAI/OuteTTS-0.1-350M-GGUF",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-17"
-    },
-    {
       "id": "hotdogs/omnivoice-thai",
       "name": "omnivoice",
       "source": "huggingface",
@@ -6850,48 +7144,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-24"
-    },
-    {
-      "id": "tencent/AuK-Flash",
-      "name": "AuK",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 683,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/tencent/AuK-Flash",
-      "framework": "unknown",
-      "last_checked": "2026-11-16T10:39:56+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-09-14"
-    },
-    {
-      "id": "zai-org/GLM-TTS",
-      "name": "GLM",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 680,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/zai-org/GLM-TTS",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-08-04"
     },
     {
       "id": "CC-TM/Qwen3-TTS-GGUF",
@@ -6966,6 +7218,49 @@
       "new_at": "2026-08-04"
     },
     {
+      "id": "beleata74/BgTTS-40M-Engram-Loop-Home-Assistant",
+      "name": "BgTTS",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 668,
+      "size_mb": null,
+      "languages": [
+        "bg",
+        "en"
+      ],
+      "eu_languages": [
+        "bg",
+        "en"
+      ],
+      "model_url": "https://huggingface.co/beleata74/BgTTS-40M-Engram-Loop-Home-Assistant",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
+      "id": "ai4bharat/indic-parler-tts-pretrained",
+      "name": "indic",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 660,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/ai4bharat/indic-parler-tts-pretrained",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
+    },
+    {
       "id": "NANI-Nithin/Qwen3-TTS-12Hz-1.7B-Base-GGUF",
       "name": "Qwen3",
       "source": "huggingface",
@@ -6995,6 +7290,47 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-12"
+    },
+    {
+      "id": "litert-community/Audio8-TTS-Realistic-0.6b",
+      "name": "Audio8",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 646,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "it",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "sv"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "it",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "sv"
+      ],
+      "model_url": "https://huggingface.co/litert-community/Audio8-TTS-Realistic-0.6b",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-11-23"
     },
     {
       "id": "cfahlgren1/fiato",
@@ -7062,6 +7398,27 @@
       "new_at": "2026-11-23"
     },
     {
+      "id": "Aratako/MioTTS-1.7B",
+      "name": "MioTTS",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 627,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/Aratako/MioTTS-1.7B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
       "id": "KRAFTON/Raon-OpenTTS-1B",
       "name": "Raon",
       "source": "huggingface",
@@ -7081,6 +7438,27 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-31"
+    },
+    {
+      "id": "tencent/AuK-Flash",
+      "name": "AuK",
+      "source": "huggingface",
+      "license": "mit",
+      "license_oss": true,
+      "downloads": 624,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/tencent/AuK-Flash",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-09-14"
     },
     {
       "id": "Thorsten-Voice/Kokoro",
@@ -7140,27 +7518,6 @@
       "new_at": "2026-11-16"
     },
     {
-      "id": "Lucasllfs/Razo-piper-voice",
-      "name": "Razo",
-      "source": "huggingface",
-      "license": "mit",
-      "license_oss": true,
-      "downloads": 615,
-      "size_mb": null,
-      "languages": [
-        "pt"
-      ],
-      "eu_languages": [
-        "pt"
-      ],
-      "model_url": "https://huggingface.co/Lucasllfs/Razo-piper-voice",
-      "framework": "piper",
-      "last_checked": "2026-11-09T10:55:42+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
       "id": "canopylabs/orpheus-3b-0.1-pretrained",
       "name": "orpheus",
       "source": "huggingface",
@@ -7182,37 +7539,12 @@
       "new_at": "2026-08-04"
     },
     {
-      "id": "second-state/OuteTTS-0.3-500M-GGUF",
-      "name": "OuteTTS",
-      "source": "huggingface",
-      "license": "cc-by-nc-4.0",
-      "license_oss": true,
-      "downloads": 596,
-      "size_mb": null,
-      "languages": [
-        "de",
-        "en",
-        "fr"
-      ],
-      "eu_languages": [
-        "de",
-        "en",
-        "fr"
-      ],
-      "model_url": "https://huggingface.co/second-state/OuteTTS-0.3-500M-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-09"
-    },
-    {
       "id": "HKUSTAudio/Llasa-8B",
       "name": "Llasa",
       "source": "huggingface",
       "license": "cc-by-nc-4.0",
       "license_oss": true,
-      "downloads": 588,
+      "downloads": 593,
       "size_mb": null,
       "languages": [
         "en"
@@ -7222,7 +7554,7 @@
       ],
       "model_url": "https://huggingface.co/HKUSTAudio/Llasa-8B",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-14"
@@ -7270,37 +7602,33 @@
       "new_at": "2026-11-30"
     },
     {
-      "id": "second-state/OuteTTS-0.3-1B-GGUF",
-      "name": "OuteTTS",
+      "id": "zai-org/GLM-TTS",
+      "name": "GLM",
       "source": "huggingface",
-      "license": "cc-by-nc-4.0",
+      "license": "mit",
       "license_oss": true,
-      "downloads": 579,
+      "downloads": 583,
       "size_mb": null,
       "languages": [
-        "de",
-        "en",
-        "fr"
+        "en"
       ],
       "eu_languages": [
-        "de",
-        "en",
-        "fr"
+        "en"
       ],
-      "model_url": "https://huggingface.co/second-state/OuteTTS-0.3-1B-GGUF",
+      "model_url": "https://huggingface.co/zai-org/GLM-TTS",
       "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
       "samples_generated": false,
-      "new_at": "2026-09-21"
+      "new_at": "2026-08-04"
     },
     {
-      "id": "speechbrain/tts-tacotron2-ljspeech",
-      "name": "tts",
+      "id": "moonshotai/Kimi-Audio-7B",
+      "name": "Kimi",
       "source": "huggingface",
-      "license": "apache-2.0",
+      "license": "mit",
       "license_oss": true,
-      "downloads": 577,
+      "downloads": 583,
       "size_mb": null,
       "languages": [
         "en"
@@ -7308,11 +7636,33 @@
       "eu_languages": [
         "en"
       ],
-      "model_url": "https://huggingface.co/speechbrain/tts-tacotron2-ljspeech",
-      "framework": "tacotron",
-      "last_checked": "2026-11-30T12:57:54+0000",
+      "model_url": "https://huggingface.co/moonshotai/Kimi-Audio-7B",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
       "status": "active",
-      "samples_generated": false
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
+      "id": "11mlabs/indri-0.1-124m-tts",
+      "name": "indri",
+      "source": "huggingface",
+      "license": "cc-by-sa-4.0",
+      "license_oss": true,
+      "downloads": 578,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/11mlabs/indri-0.1-124m-tts",
+      "framework": "parlertts",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-08-31"
     },
     {
       "id": "cstr/bananamind-tts-GGUF",
@@ -7404,68 +7754,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-10-26"
-    },
-    {
-      "id": "mlx-community/orpheus-3b-0.1-ft-8bit",
-      "name": "orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 567,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/mlx-community/orpheus-3b-0.1-ft-8bit",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-30"
-    },
-    {
-      "id": "unsloth/orpheus-3b-0.1-pretrained-unsloth-bnb-4bit",
-      "name": "orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 566,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/unsloth/orpheus-3b-0.1-pretrained-unsloth-bnb-4bit",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-09-28"
-    },
-    {
-      "id": "ai4bharat/indic-parler-tts-pretrained",
-      "name": "indic",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 565,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/ai4bharat/indic-parler-tts-pretrained",
-      "framework": "parlertts",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false
     },
     {
       "id": "BlueRoseLabs/Silencio-2",
@@ -7751,6 +8039,37 @@
       "new_at": "2026-10-05"
     },
     {
+      "id": "dawsonvosburg/Libra-TTS-gguf",
+      "name": "Libra",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 535,
+      "size_mb": null,
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "eu_languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt"
+      ],
+      "model_url": "https://huggingface.co/dawsonvosburg/Libra-TTS-gguf",
+      "framework": "unknown",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
       "id": "onnx-community/phonon-31m-en-ONNX",
       "name": "phonon",
       "source": "huggingface",
@@ -7791,48 +8110,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-09-14"
-    },
-    {
-      "id": "mehdi-hf/tiny-ava",
-      "name": "tiny",
-      "source": "huggingface",
-      "license": "cc-by-4.0",
-      "license_oss": true,
-      "downloads": 524,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/mehdi-hf/tiny-ava",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-30"
-    },
-    {
-      "id": "prithivMLmods/tiny-voca-GGUF",
-      "name": "tiny",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 519,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/prithivMLmods/tiny-voca-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-23T11:49:39+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-23"
     },
     {
       "id": "klein-ml/Klein-TTS-X1.5-Pro",
@@ -7897,6 +8174,27 @@
       "new_at": "2026-09-07"
     },
     {
+      "id": "drmhse/nano-edge-tts",
+      "name": "nano",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 514,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/drmhse/nano-edge-tts",
+      "framework": "kokoro",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false,
+      "new_at": "2026-12-07"
+    },
+    {
       "id": "AuroraAI-Research/AuroraTTS-100K",
       "name": "AuroraTTS",
       "source": "huggingface",
@@ -7916,6 +8214,26 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-11-16"
+    },
+    {
+      "id": "speechbrain/tts-tacotron2-ljspeech",
+      "name": "tts",
+      "source": "huggingface",
+      "license": "apache-2.0",
+      "license_oss": true,
+      "downloads": 512,
+      "size_mb": null,
+      "languages": [
+        "en"
+      ],
+      "eu_languages": [
+        "en"
+      ],
+      "model_url": "https://huggingface.co/speechbrain/tts-tacotron2-ljspeech",
+      "framework": "tacotron",
+      "last_checked": "2026-12-07T12:42:24+0000",
+      "status": "active",
+      "samples_generated": false
     },
     {
       "id": "rumik-ai/rumik-oss-1",
@@ -8052,27 +8370,6 @@
       "status": "active",
       "samples_generated": false,
       "new_at": "2026-08-17"
-    },
-    {
-      "id": "PkmX/orpheus-3b-0.1-ft-Q8_0-GGUF",
-      "name": "orpheus",
-      "source": "huggingface",
-      "license": "apache-2.0",
-      "license_oss": true,
-      "downloads": 500,
-      "size_mb": null,
-      "languages": [
-        "en"
-      ],
-      "eu_languages": [
-        "en"
-      ],
-      "model_url": "https://huggingface.co/PkmX/orpheus-3b-0.1-ft-Q8_0-GGUF",
-      "framework": "unknown",
-      "last_checked": "2026-11-30T12:57:54+0000",
-      "status": "active",
-      "samples_generated": false,
-      "new_at": "2026-11-30"
     }
   ]
 }
